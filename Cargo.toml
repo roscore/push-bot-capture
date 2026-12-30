@@ -1,0 +1,9 @@
+[package]
+name = "push-bot-capture"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+description = "Offline planar capture-point analysis and deterministic CSV traces"
+
+[dependencies]
